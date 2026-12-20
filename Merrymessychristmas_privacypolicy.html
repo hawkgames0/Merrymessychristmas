@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b20">
+  <meta name="description" content="Privacy Policy for Merry Messy Christmas by Hawk Games.">
+  <title>Merry Messy Christmas — Privacy Policy | Hawk Games</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --pine: #173b2b;
+      --pine-dark: #102b20;
+      --red: #a92f36;
+      --gold: #d5ad5c;
+      --paper: #fffdf7;
+      --ink: #26332c;
+      --muted: #68756c;
+      --line: #e9e4d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(213,173,92,.16), transparent 32%),
+        linear-gradient(145deg, #0d241b, #173b2b 58%, #28533d);
+      color: var(--ink);
+      font: 16px/1.72 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    /* Lightweight CSS-only snowfall: no JavaScript, images, or libraries. */
+    .snow {
+      position: fixed;
+      inset: -120px 0 0;
+      z-index: 5;
+      pointer-events: none;
+      overflow: hidden;
+      opacity: .72;
+    }
+    .snow::before, .snow::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-repeat: repeat;
+      will-change: transform;
+    }
+    .snow::before {
+      background-image:
+        radial-gradient(2px 2px at 20px 30px, #fff 98%, transparent),
+        radial-gradient(2px 2px at 90px 80px, rgba(255,255,255,.9) 98%, transparent),
+        radial-gradient(3px 3px at 160px 40px, rgba(255,255,255,.85) 98%, transparent),
+        radial-gradient(2px 2px at 220px 130px, #fff 98%, transparent);
+      background-size: 260px 180px;
+      animation: snowfall 18s linear infinite;
+    }
+    .snow::after {
+      background-image:
+        radial-gradient(1px 1px at 35px 55px, #fff 98%, transparent),
+        radial-gradient(2px 2px at 125px 115px, rgba(255,255,255,.8) 98%, transparent),
+        radial-gradient(1px 1px at 205px 25px, #fff 98%, transparent);
+      background-size: 230px 150px;
+      opacity: .65;
+      animation: snowfall 27s linear infinite, snowdrift 8s ease-in-out infinite alternate;
+    }
+    @keyframes snowfall {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(0, 180px, 0); }
+    }
+    @keyframes snowdrift {
+      from { margin-left: -12px; }
+      to { margin-left: 12px; }
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      width: min(920px, 100%);
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 20px;
+      box-shadow: 0 18px 55px rgba(0,0,0,.28);
+    }
+    header {
+      position: relative;
+      overflow: hidden;
+      padding: 48px clamp(22px, 6vw, 58px) 40px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(213,173,92,.23), transparent 25%),
+        linear-gradient(125deg, #102b20, #1e5037 72%, #285b40);
+      border-bottom: 5px solid var(--gold);
+    }
+    .header-decoration {
+      position: absolute;
+      right: 28px;
+      top: 22px;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      opacity: .2;
+      user-select: none;
+      pointer-events: none;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #f3d99d;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      position: relative;
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(2.1rem, 5.5vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -.045em;
+    }
+    .subtitle { margin: 13px 0 0; color: #e8efe9; font-size: 1.15rem; }
+    .contact { margin: 20px 0 0; color: #f7f0df; font-size: .94rem; }
+    a { color: var(--red); overflow-wrap: anywhere; }
+    header a { color: #ffe5a8; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      padding: 17px clamp(22px, 6vw, 58px);
+      background: #f7f3e9;
+      border-bottom: 1px solid var(--line);
+    }
+    nav a {
+      display: inline-block;
+      padding: 7px 13px;
+      border: 1px solid #d8dfd5;
+      border-radius: 999px;
+      color: var(--pine);
+      font-size: .86rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color .18s ease;
+    }
+    nav a:hover { background: #eaf1e9; }
+    main { padding: 10px clamp(22px, 6vw, 58px) 42px; }
+    .updated {
+      display: inline-block;
+      margin: 22px 0 6px;
+      padding: 6px 12px;
+      border-left: 3px solid var(--gold);
+      border-radius: 3px;
+      background: #f8f1df;
+      color: #554629;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 34px 0 11px;
+      padding-bottom: 9px;
+      border-bottom: 2px solid #e5eadf;
+      color: var(--pine);
+      font-size: 1.42rem;
+      line-height: 1.3;
+    }
+    h3 { margin: 20px 0 6px; color: var(--red); font-size: 1.06rem; }
+    p { margin: 10px 0; }
+    ul { margin: 8px 0 17px; padding-left: 22px; }
+    li { margin: 8px 0; padding-left: 3px; }
+    .note {
+      margin: 24px 0 4px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      background: #fbf6e9;
+    }
+    footer {
+      padding: 22px clamp(22px, 6vw, 58px);
+      background: #f5f3ec;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+    @media (max-width: 520px) {
+      body { padding: 0; }
+      .page { border: 0; border-radius: 0; }
+      header { padding-top: 36px; }
+      .header-decoration { right: 14px; top: 16px; }
+      nav { gap: 7px; }
+      nav a { font-size: .82rem; padding: 7px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .snow::before, .snow::after { animation: none; }
+      nav a { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <div class="page">
+    <header>
+      <div class="header-decoration" aria-hidden="true">❄</div>
+      <p class="eyebrow">Hawk Games · A festive family adventure</p>
+      <h1>Merry Messy Christmas</h1>
+      <p class="subtitle">Privacy Policy</p>
+      <p class="contact">Questions about privacy? <a href="mailto:hawkgamesupport@gmail.com">hawkgamesupport@gmail.com</a></p>
+    </header>
+
+    <nav aria-label="Page sections">
+      <a href="#information">Information</a>
+      <a href="#use">How we use it</a>
+      <a href="#sharing">Services</a>
+      <a href="#children">Children</a>
+      <a href="#choices">Your choices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <p class="updated">Effective date: 20 December 2026</p>
+
+      <p>
+        Hawk Games ("we", "our", or "us") develops and publishes
+        <strong>Merry Messy Christmas</strong> (the "Game"). This Privacy Policy
+        explains what information may be collected or processed when you install
+        or play the Game, how it is used, and the choices available to you.
+      </p>
+      <p>
+        The Game may use the services described below. The exact information
+        processed can depend on the features you use, your device and settings,
+        and the SDK versions and configuration included in the version you install.
+      </p>
+
+      <h2 id="information">1. Information that may be collected or processed</h2>
+      <ul>
+        <li><strong>Gameplay and local data:</strong> Game progress, completed missions
+          and activities, virtual currency, unlocked content, and settings may be
+          stored on your device to provide game functionality.</li>
+        <li><strong>Device and technical information:</strong> Our service providers
+          may process details such as device model, operating system and app version,
+          language, IP address, device identifiers, advertising identifiers, crash
+          reports, and performance diagnostics.</li>
+        <li><strong>Analytics information:</strong> Firebase Analytics may process
+          app interactions and usage events, session information, approximate
+          location inferred from IP address, device information, and app instance
+          identifiers to help us understand usage and improve the Game. The events
+          collected depend on our analytics configuration.</li>
+        <li><strong>Advertising information:</strong> The Game uses LevelPlay
+          mediation (ironSource) and may serve ads through participating networks
+          such as Unity Ads and Google AdMob, as well as other networks enabled in
+          the mediation setup. These providers may process advertising identifiers,
+          IP address, device information, ad impressions, clicks, and related
+          diagnostics for ad delivery, measurement, fraud prevention, and
+          personalization where permitted.</li>
+        <li><strong>Google Play Games:</strong> If you choose to sign in or use its
+          features, Google Play Games may process your player identifier, profile
+          information such as display name, authentication status, achievements,
+          and leaderboard activity to provide those features.</li>
+        <li><strong>In-app purchases:</strong> Purchases are integrated through
+          Unity In-App Purchasing (Unity IAP) and Google Play Billing. Google Play
+          processes payment information and provides purchase status or transaction
+          details needed to complete, validate, or restore purchases. We do not
+          receive your full payment-card details.</li>
+        <li><strong>Push notifications:</strong> If push notifications are enabled,
+          Firebase Cloud Messaging or the configured notification service may
+          process a device/app registration token and technical delivery information
+          to send notifications. You can manage notification permission in Android
+          settings.</li>
+        <li><strong>Android sharing:</strong> If you choose to use the Game's share
+          feature, Android may open the system Sharesheet so you can select another
+          app or recipient. The selected app handles the content you choose to
+          share under its own privacy policy. We do not receive the recipient's
+          personal information merely because you open the Sharesheet.</li>
+      </ul>
+
+      <h2 id="use">2. How information may be used</h2>
+      <p>Depending on the feature, information may be used to:</p>
+      <ul>
+        <li>operate the Game and save gameplay progress and preferences;</li>
+        <li>provide Google Play Games sign-in, achievements, and leaderboards when used;</li>
+        <li>process, validate, and restore eligible in-app purchases;</li>
+        <li>deliver push notifications where enabled and permitted;</li>
+        <li>display, limit, measure, and improve advertisements through LevelPlay mediation;</li>
+        <li>understand aggregate gameplay and app usage through Firebase Analytics;</li>
+        <li>diagnose crashes, improve stability and performance, and protect against fraud or abuse; and</li>
+        <li>comply with applicable laws and respond to valid legal requests.</li>
+      </ul>
+
+      <h2 id="sharing">3. Third-party services and sharing</h2>
+      <p>
+        We do not sell your personal information. Information may be shared with
+        or collected directly by service providers when their SDKs or features are
+        active. These may include:
+      </p>
+      <ul>
+        <li><strong>Unity LevelPlay / ironSource:</strong> advertising mediation and
+          ad delivery management;</li>
+        <li><strong>Unity Ads and Google AdMob:</strong> participating advertising
+          networks that may deliver and measure ads;</li>
+        <li><strong>Other LevelPlay partner networks:</strong> additional ad providers
+          enabled in the mediation configuration;</li>
+        <li><strong>Google Firebase Analytics:</strong> app usage and performance
+          insights, according to the Firebase configuration used;</li>
+        <li><strong>Firebase Cloud Messaging:</strong> push notification delivery,
+          if enabled;</li>
+        <li><strong>Google Play Games Services:</strong> player sign-in, achievements,
+          and leaderboards, if used;</li>
+        <li><strong>Google Play and Google Play Billing:</strong> app distribution,
+          licensing, and in-app purchase processing; and</li>
+        <li><strong>Android Sharesheet and selected apps:</strong> sharing content
+          only when you choose to use the share feature.</li>
+      </ul>
+      <p>
+        These providers may process information under their own privacy policies
+        and terms. For more information, review
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>,
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>,
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity's Privacy Policy</a>,
+        and the policies of any advertising partners serving ads in the Game.
+      </p>
+
+      <h2 id="retention">4. Data storage and retention</h2>
+      <p>
+        Gameplay progress and settings may be stored locally on your device.
+        Information processed by third-party services is retained according to
+        those providers' policies and retention settings. We retain information
+        under our control only for as long as reasonably necessary for the purposes
+        described in this policy or as required by law.
+      </p>
+      <p>
+        Uninstalling the Game may remove locally stored data, but it may not delete
+        information already processed by Google or other service providers.
+      </p>
+
+      <h2 id="children">5. Children's privacy</h2>
+      <p>
+        Merry Messy Christmas is designed as a family-friendly game. We do not
+        knowingly ask children to submit personal information directly. The Game
+        may integrate analytics, advertising, notifications, and platform services.
+        Their collection and use must be configured in accordance with the intended
+        audience, applicable age requirements, parental consent rules, and the
+        policies of the relevant providers.
+      </p>
+      <p>
+        Parents or guardians who have a privacy concern about a child using the
+        Game can contact us using the details below.
+      </p>
+
+      <h2 id="security">6. Security</h2>
+      <p>
+        We take reasonable steps to protect information under our control. However,
+        no application, device, or internet transmission can be guaranteed to be
+        completely secure.
+      </p>
+
+      <h2 id="international">7. International data processing</h2>
+      <p>
+        Our service providers may process information on servers located in
+        countries other than your own. Their processing is subject to their
+        applicable privacy terms and safeguards.
+      </p>
+
+      <h2 id="choices">8. Your choices and privacy requests</h2>
+      <ul>
+        <li>You can manage app permissions and notification permissions through
+          Android settings.</li>
+        <li>You can manage advertising settings or reset/limit your advertising
+          identifier using the controls provided by your Android device, where available.</li>
+        <li>You can choose whether to use optional Google Play Games features,
+          Android sharing, and in-app purchases.</li>
+        <li>You can contact us to ask about information under our control or request
+          deletion, subject to applicable law and technical limitations.</li>
+      </ul>
+      <p>
+        To submit a privacy request, email
+        <a href="mailto:hawkgamesupport@gmail.com">hawkgamesupport@gmail.com</a>.
+        Please do not include passwords, payment-card details, or other sensitive
+        information in your email.
+      </p>
+
+      <h2 id="changes">9. Changes to this Privacy Policy</h2>
+      <p>
+        We may update this policy when the Game, its services, or applicable
+        requirements change. The updated version will be published on this page
+        with a revised effective date. Please review it periodically.
+      </p>
+
+      <h2 id="contact">10. Contact us</h2>
+      <p>
+        <strong>Developer:</strong> Hawk Games<br>
+        <strong>Game:</strong> Merry Messy Christmas<br>
+        <strong>Email:</strong>
+        <a href="mailto:hawkgamesupport@gmail.com">hawkgamesupport@gmail.com</a>
+      </p>
+
+      <div class="note">
+        <strong>Publishing checklist:</strong> This draft reflects the integrations
+        you told us you plan to use. Before publishing, verify the final SDK list,
+        Firebase events and settings, LevelPlay partner networks, notification
+        implementation, Google Play Games features, and the actual data collected
+        by your release build. Your Google Play Data safety form and target-audience
+        declarations must match the shipped app and each SDK's configuration.
+      </div>
+    </main>
+
+    <footer>
+      © 2026 Hawk Games · Merry Messy Christmas
+    </footer>
+  </div>
+</body>
+</html>
